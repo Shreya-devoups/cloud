@@ -1,3 +1,8 @@
 my name is shreya
 we are studying git
+<<<<<<< Updated upstream
 shruti
+=======
+hey
+cloud aws
+>>>>>>> Stashed changes
